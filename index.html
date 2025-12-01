@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">RainBear - 雨中小熊</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 雨滴容器 -->
+    <div class="rain-container" id="rain"></div>
+
+    <!-- 页面指示器 -->
+    <div class="page-indicators">
+        <div class="page-dot active" data-index="0"></div>
+        <div class="page-dot" data-index="1"></div>
+        <div class="page-dot" data-index="2"></div>
+    </div>
+
+    <!-- 全屏滚动容器 -->
+    <div class="fullpage-container" id="fullpage">
+        <!-- 第一屏：英雄区 -->
+        <section class="section" data-section="0">
+            <div class="hero">
+                <div class="hero-visual">
+                    <div class="cloud cloud-1">☁️</div>
+                    <div class="cloud cloud-2">☁️</div>
+                    <div class="cloud cloud-3">🌧️</div>
+                </div>
+                <div class="hero-content">
+                    <div class="bear-emoji">🧸</div>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Rain</span><span class="brown-text">Bear</span>
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">在雨中漫步的小熊，寻找生活中的温暖与美好</p>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <span data-i18n="hero.scrollHint">向下滚动</span>
+                <span class="scroll-hint-icon">↓</span>
+            </div>
+        </section>
+
+        <!-- 第二屏：特色区 -->
+        <section class="section" data-section="1">
+            <div class="section-inner">
+                <div class="features">
+                    <h2 class="section-title" data-i18n="features.title">我们的特色</h2>
+                    <div class="feature-grid">
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🌧️</div>
+                            <h3 data-i18n="features.rain.title">雨天陪伴</h3>
+                            <p data-i18n="features.rain.desc">无论风雨，RainBear 都会在你身边，给你最温暖的陪伴</p>
+                        </div>
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🍯</div>
+                            <h3 data-i18n="features.honey.title">甜蜜时光</h3>
+                            <p data-i18n="features.honey.desc">像蜂蜜一样甜蜜的体验，让每一刻都充满幸福感</p>
+                        </div>
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🌈</div>
+                            <h3 data-i18n="features.rainbow.title">雨后彩虹</h3>
+                            <p data-i18n="features.rainbow.desc">风雨过后总会有彩虹，我们一起期待美好的明天</p>
+                        </div>
+                        <div class="feature-card glass">
+                            <div class="feature-icon">💤</div>
+                            <h3 data-i18n="features.sleep.title">安心入眠</h3>
+                            <p data-i18n="features.sleep.desc">听着雨声，抱着小熊，享受最舒适的休息时光</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第三屏：关于区 -->
+        <section class="section" data-section="2">
+            <div class="about">
+                <div class="about-content glass">
+                    <h2 data-i18n="about.title">关于 RainBear</h2>
+                    <p data-i18n="about.desc">
+                        RainBear 诞生于一个雨天的午后。我们相信，即使在最阴沉的雨天，
+                        也有温暖的力量在等待着我们。就像一只可爱的小熊，不惧风雨，
+                        勇敢地在雨中漫步，寻找属于自己的那份温暖。
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">365</span>
+                            <span class="stat-label" data-i18n="about.stats.days">天陪伴</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label" data-i18n="about.stats.warmth">温暖</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label" data-i18n="about.stats.healing">治愈力</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
